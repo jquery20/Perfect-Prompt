@@ -1,0 +1,5 @@
+{
+  "name": "AI Prompt Enhancer",
+  "description": "An online tool that uses the Gemini API to refine and enhance user-provided prompts, making them more specific, contextual, and effective for generative AI models.",
+  "requestFramePermissions": []
+}
